@@ -1,0 +1,35 @@
+[
+  {
+    "v": 8,
+    "name": "kafka-pix",
+    "folders": [],
+    "requests": [
+      {
+        "v": "14",
+        "name": "http://localhost:8080/pix",
+        "method": "POST",
+        "endpoint": "http://localhost:8080/pix",
+        "params": [],
+        "headers": [],
+        "preRequestScript": "",
+        "testScript": "",
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "body": {
+          "contentType": "application/json",
+          "body": "{\n  \"chaveOrigem\": \"123\",\n  \"chaveDestino\": \"456\",\n  \"valor\": 1900\n}"
+        },
+        "requestVariables": [],
+        "responses": {}
+      }
+    ],
+    "auth": {
+      "authType": "none",
+      "authActive": true
+    },
+    "headers": [],
+    "_ref_id": "coll_mc3ta3hz_4896f31b-f8ec-44f0-9b54-fb39fafc5c4b"
+  }
+]
